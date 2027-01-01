@@ -1,9 +1,9 @@
 {
-  "code": 11,
-  "name": "2.4",
-  "apk": "AmoreFix-2.4.apk",
-  "size": 664275,
-  "sha256": "4a832167fbd1fb43e87d59d627d28879a544d16b3fa0558fd2c0b7faa979320f",
-  "hi": "नया अपडेट आने पर लाल पट्टी सामने दिखेगी। उस पर दबाकर अपडेट करें।\nनया: और > ऐप शेयर करें। ऐप का लिंक सीधे WhatsApp या कहीं और भेजें।",
-  "en": "A red notice shows when a new version is ready. Tap it to update.\nNew: More > Share app. Send the app link straight to WhatsApp and other apps."
+  "code": 12,
+  "name": "2.5",
+  "apk": "AmoreFix-2.5.apk",
+  "size": 668371,
+  "sha256": "56d94b1db828adf06cafbb80147132bfee40e015fccb21c2946a1d4d17504119",
+  "hi": "रिचार्ज: हर रिचार्ज और डाले गए बैलेंस को अब बदल (Edit) और डिलीट कर सकते हैं। हिसाब अपने-आप सही हो जाता है।\nस्टाफ़ सिर्फ़ आज की एंट्री बदल सकता है, दुकान बंद होने तक। मालिक सब बदल सकता है। स्टाफ़ कुछ बदले तो मालिक को सूचना मिलेगी।",
+  "en": "Recharge: every recharge and added balance can now be edited and deleted. The accounts set themselves right.\nStaff can change only today's entries, until the shop is closed. The owner can change all. The owner is told when staff change something."
 }
