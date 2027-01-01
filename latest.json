@@ -1,9 +1,9 @@
 {
-  "code": 12,
-  "name": "2.5",
-  "apk": "AmoreFix-2.5.apk",
-  "size": 668371,
-  "sha256": "56d94b1db828adf06cafbb80147132bfee40e015fccb21c2946a1d4d17504119",
-  "hi": "रिचार्ज: हर रिचार्ज और डाले गए बैलेंस को अब बदल (Edit) और डिलीट कर सकते हैं। हिसाब अपने-आप सही हो जाता है।\nस्टाफ़ सिर्फ़ आज की एंट्री बदल सकता है, दुकान बंद होने तक। मालिक सब बदल सकता है। स्टाफ़ कुछ बदले तो मालिक को सूचना मिलेगी।",
-  "en": "Recharge: every recharge and added balance can now be edited and deleted. The accounts set themselves right.\nStaff can change only today's entries, until the shop is closed. The owner can change all. The owner is told when staff change something."
+  "code": 13,
+  "name": "2.6",
+  "apk": "AmoreFix-2.6.apk",
+  "size": 680659,
+  "sha256": "7f166f0d0d252cb7bd4e19c2af6a894477d477c530f0857432aca39c9ed223ee",
+  "hi": "जॉब कार्ड अब सुंदर PDF में: लोगो, दुकान, ग्राहक, मोबाइल, खराबी और चार्ज सब अलग-अलग। WhatsApp पर सीधे भेजें।\nनया रिपेयर आसान: ग्राहक सबसे नीचे, फ़ोन नंबर ज़रूरी नहीं, खराबी एक टैप में।\nबाहर से लाया पार्ट सप्लायर की उधारी में जोड़ें, नया सप्लायर वहीं से जुड़ेगा।\nअपडेट की लाल पट्टी अब नीचे है, बटन उसी में।\nपेज नीचे खींचें तो ऐप रिफ्रेश होगा।\nहोम पर नया साइड मेन्यू।",
+  "en": "The job card is now a smart PDF with your logo, shop, customer, mobile, problem and charges. Send it straight on WhatsApp.\nNew repair is easier: the customer comes last, the number is optional, and the problem is one tap.\nA part bought outside can go on udhaari, and a new supplier is added right there.\nThe red update notice is now at the bottom, with its own button.\nPull the page down to refresh.\nA new side menu on Home."
 }
