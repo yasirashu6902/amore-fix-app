@@ -1,9 +1,9 @@
 {
-  "code": 9,
-  "name": "2.2",
-  "apk": "AmoreFix-2.2.apk",
-  "size": 651987,
-  "sha256": "ccbd7bffded5a8c5b812f25fef18efc89ae05912f567aef378ef0884e810bf54",
-  "hi": "ऐप अब खुद बताएगा कि नया अपडेट आया है।\nरिचार्ज बैलेंस देखना और जोड़ना आसान हुआ।",
-  "en": "The app now tells you when a new version is ready.\nRecharge balance is easier to see and add to."
+  "code": 10,
+  "name": "2.3",
+  "apk": "AmoreFix-2.3.apk",
+  "size": 664275,
+  "sha256": "5dc401ccdd1aeb3ceb6c0c2db00cf863adb68d87d276cd328a3f0320450a7720",
+  "hi": "अब एक दुकान कई फ़ोन पर चलेगी। मालिक और स्टाफ अपने-अपने फ़ोन से लॉगिन करेंगे।\nबिना इंटरनेट भी एंट्री होगी और बाद में क्लाउड में चली जाएगी।\nइसे चालू करने के लिए: और > क्लाउड और फ़ोन।",
+  "en": "One shop now works on many phones. The owner and staff sign in on their own phones.\nEntries still work without internet and go to the cloud later.\nTo turn it on: More > Cloud and phones."
 }
