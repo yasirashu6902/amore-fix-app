@@ -1,9 +1,9 @@
 {
-  "code": 18,
-  "name": "3.1",
-  "apk": "AmoreFix-3.1.apk",
-  "size": 721619,
-  "sha256": "830cf19885cb8f287b4e0aa7b973390103b46970f5ec11c8737cba1261a351b9",
-  "hi": "कैमरा अब ऐप के अंदर ही खुलता है। पहली बार इजाज़त माँगे तो Allow दबाएँ।\nफोटो लगते ही पास में हरा ✓ और \"फोटो लग गई\" दिखता है, कैमरे से भी और गैलरी से भी।\nदो उंगलियों से अब ऐप ज़ूम नहीं होता।\nफ़ोन की हालत चुनते ही सिर्फ़ काम की चीज़ें पूछी जाती हैं। डेड: चार्ज। नेटवर्क नहीं: चार्ज, एडवांस और IMEI। लोगो पर अटका: चार्ज और एडवांस। तैयार होने की तारीख हर बार भरनी है।\n3.0 में आया: नया रिपेयर में ग्राहक और रिटेल, हर फ़ोन पर \"फ़ोन तैयार है\" और \"नहीं बना\"।",
-  "en": "The camera now opens inside the app. Tap Allow when it asks the first time.\nA green tick and \"Photo added\" show beside the photo, from the camera and from the gallery.\nTwo fingers no longer zoom the app.\nChoosing the phone's condition leaves only what is needed. Dead: charge. No network: charge, advance and IMEI. Stuck on logo: charge and advance. The ready date is always filled.\nNew in 3.0: Customer and Retail in New repair, and \"Phone is ready\" / \"Not repaired\" on every phone."
+  "code": 19,
+  "name": "3.2",
+  "apk": "AmoreFix-3.2.apk",
+  "size": 725715,
+  "sha256": "73157d3afa554c3bf843eff45cd090502c3b43ae4e0e2caa2c0d498611d23141",
+  "hi": "होम पर \"आज का गल्ला\": नई बिक्री, रिचार्ज और नया रिपेयर से कितना आया, खर्च में कितना गया। दबाने पर पूरा हिसाब खुलता है।\nउसके बगल में \"आज का मुनाफ़ा\" या \"आज का नुकसान\", जो भी हो।\nदुकान बंद करने और खोलने के लिए बटन को 3 सेकंड दबाकर रखें। अलग से कैश गिनना ज़रूरी नहीं।\nकैश गिनकर बंद करना हो तो: और > मेरी दुकान > कैश गिनकर बंद करें।\nदुकान के सब फ़ोन पर यह अपडेट डालें।",
+  "en": "\"Today's galla\" on Home: what came from new sale, recharge and new repair, and what went in expenses. Tap it for the full account.\nBeside it, \"Today's profit\" or \"Today's loss\", whichever it is.\nHold the button for 3 seconds to close or open the shop. Counting the cash is no longer a must.\nTo count first: More > My Shop > Count cash and close.\nPut this update on all phones of the shop."
 }
