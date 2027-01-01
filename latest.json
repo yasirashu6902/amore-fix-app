@@ -1,9 +1,9 @@
 {
-  "code": 13,
-  "name": "2.6",
-  "apk": "AmoreFix-2.6.apk",
-  "size": 680659,
-  "sha256": "7f166f0d0d252cb7bd4e19c2af6a894477d477c530f0857432aca39c9ed223ee",
-  "hi": "जॉब कार्ड अब सुंदर PDF में: लोगो, दुकान, ग्राहक, मोबाइल, खराबी और चार्ज सब अलग-अलग। WhatsApp पर सीधे भेजें।\nनया रिपेयर आसान: ग्राहक सबसे नीचे, फ़ोन नंबर ज़रूरी नहीं, खराबी एक टैप में।\nबाहर से लाया पार्ट सप्लायर की उधारी में जोड़ें, नया सप्लायर वहीं से जुड़ेगा।\nअपडेट की लाल पट्टी अब नीचे है, बटन उसी में।\nपेज नीचे खींचें तो ऐप रिफ्रेश होगा।\nहोम पर नया साइड मेन्यू।",
-  "en": "The job card is now a smart PDF with your logo, shop, customer, mobile, problem and charges. Send it straight on WhatsApp.\nNew repair is easier: the customer comes last, the number is optional, and the problem is one tap.\nA part bought outside can go on udhaari, and a new supplier is added right there.\nThe red update notice is now at the bottom, with its own button.\nPull the page down to refresh.\nA new side menu on Home."
+  "code": 14,
+  "name": "2.7",
+  "apk": "AmoreFix-2.7.apk",
+  "size": 701139,
+  "sha256": "fd51c7fc10726dd1c55c83b01449126877939d567543d15ed5eacf484cb37e2d",
+  "hi": "जॉब कार्ड और रिपेयर बिल का PDF नए डिज़ाइन में, \"मोबाइल रिपेयरिंग सेंटर\" के साथ।\nबाद में चुकाई उधारी अब बिल के \"मिले\" में जुड़ती है।\nलिस्ट पढ़ते समय पीला बटन छोटा हो जाता है।\nतारीख और समय अब बीच से नहीं टूटते, और शब्द आसान किए हैं।\nरिफ्रेश अब दूसरे ऐप जैसा: छोटा सफ़ेद गोला घूमता है।",
+  "en": "The job card and repair bill PDF have a new design, with \"Mobile Repairing Center\".\nUdhaari paid later now counts as received on the bill.\nThe yellow button becomes small while you read a list.\nDates no longer break in the middle, and the words are simpler.\nRefresh now looks like in other apps: a small white spinning circle."
 }
