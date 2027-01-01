@@ -4,7 +4,7 @@
 
 ## डाउनलोड
 
-**[Amore Fix डाउनलोड करें](https://github.com/yasirashu6902/amore-fix-app/raw/main/AmoreFix.apk)** (version 3.0, Android 8 या उससे नया)
+**[Amore Fix डाउनलोड करें](https://github.com/yasirashu6902/amore-fix-app/raw/main/AmoreFix.apk)** (version 3.1, Android 8 या उससे नया)
 
 1. ऊपर वाले लिंक से APK डाउनलोड करके खोलें।
 2. Android पूछे तो "Allow from this source" चालू करें।

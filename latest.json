@@ -1,9 +1,9 @@
 {
-  "code": 17,
-  "name": "3.0",
-  "apk": "AmoreFix-3.0.apk",
+  "code": 18,
+  "name": "3.1",
+  "apk": "AmoreFix-3.1.apk",
   "size": 721619,
-  "sha256": "26cdf56f2a62bb50a105698436ffc89cc7a64042da7ce5c839aecad0e8bc1301",
-  "hi": "नया रिपेयर अब दो तरह का: ग्राहक और रिटेल (दुकानदार)।\nखराबी के साथ फोटो, फ़ोन की हालत (डेड / चालू पर नेटवर्क नहीं / लोगो पर अटका) और \"क्या हुआ, कैसे हुआ\" का नोट।\nरिटेल: एक ही जॉब कार्ड में फ़ोन 2, 3, 4, 5 जोड़ें। हर फ़ोन अलग से तैयार या नहीं बना।\n\"फ़ोन तैयार है\" दबाते ही सीधे पेमेंट: कैश, UPI (ट्रांज़ैक्शन ID के साथ) या उधारी। उधारी अपने आप खाते में जुड़ती है।\n\"नहीं बना\" बटन: फ़ोन वापस और एडवांस वापस।\nदुकानदार के सब फ़ोन एक PDF जॉब कार्ड में।\nदुकान के सब फ़ोन पर यह अपडेट डालें।",
-  "en": "New repair now has two ways: Customer and Retail (shopkeeper).\nA photo with the problem, the phone's condition (dead / on but no network / stuck on logo) and a note of what happened.\nRetail: add phone 2, 3, 4, 5 to the same job card. Each phone is ready or not repaired on its own.\n\"Phone is ready\" goes straight to the payment: cash, UPI (with transaction ID) or udhaari, which is added to the account by itself.\n\"Not repaired\" button: give the phone and the advance back.\nAll phones of a shopkeeper on one PDF job card.\nPut this update on all phones of the shop."
+  "sha256": "830cf19885cb8f287b4e0aa7b973390103b46970f5ec11c8737cba1261a351b9",
+  "hi": "कैमरा अब ऐप के अंदर ही खुलता है। पहली बार इजाज़त माँगे तो Allow दबाएँ।\nफोटो लगते ही पास में हरा ✓ और \"फोटो लग गई\" दिखता है, कैमरे से भी और गैलरी से भी।\nदो उंगलियों से अब ऐप ज़ूम नहीं होता।\nफ़ोन की हालत चुनते ही सिर्फ़ काम की चीज़ें पूछी जाती हैं। डेड: चार्ज। नेटवर्क नहीं: चार्ज, एडवांस और IMEI। लोगो पर अटका: चार्ज और एडवांस। तैयार होने की तारीख हर बार भरनी है।\n3.0 में आया: नया रिपेयर में ग्राहक और रिटेल, हर फ़ोन पर \"फ़ोन तैयार है\" और \"नहीं बना\"।",
+  "en": "The camera now opens inside the app. Tap Allow when it asks the first time.\nA green tick and \"Photo added\" show beside the photo, from the camera and from the gallery.\nTwo fingers no longer zoom the app.\nChoosing the phone's condition leaves only what is needed. Dead: charge. No network: charge, advance and IMEI. Stuck on logo: charge and advance. The ready date is always filled.\nNew in 3.0: Customer and Retail in New repair, and \"Phone is ready\" / \"Not repaired\" on every phone."
 }
