@@ -1,9 +1,9 @@
 {
-  "code": 15,
-  "name": "2.8",
-  "apk": "AmoreFix-2.8.apk",
-  "size": 705235,
-  "sha256": "edb15e83e4f604c75d8047c57269014c5a991de09a0838143e6c8e8f52a78762",
-  "hi": "पूरे ऐप का लुक एक जैसा: रंग, अक्षर और दूरी एक ही नाप से, सब कुछ एक सीध में।\nहर पन्ने पर साफ़ हेडिंग, और डिब्बे के अंदर डिब्बे कम।\nआइकन और लोगो हर जगह एक आकार के।\nकीबोर्ड खुलने पर नीचे के बटन हट जाते हैं और लिखने वाली जगह दिखती रहती है। Enter से अगला खाना।\nबटन दबाने पर फ़ोन हल्का सा कंपन करता है।\nखाली खानों में उदाहरण लिखे हैं।",
-  "en": "One look everywhere: the same colours, text sizes and spacing, all in line.\nClear headings on every page and fewer boxes inside boxes.\nIcons and the logo have one shape.\nWhen the keyboard opens, the bottom buttons step aside and the field stays in view. Enter goes to the next field.\nButtons answer with a light vibration.\nEmpty fields show an example."
+  "code": 16,
+  "name": "2.9",
+  "apk": "AmoreFix-2.9.apk",
+  "size": 713427,
+  "sha256": "3cc59c1efe5f7670a16c3cd09b12eb829539dde910d5df0eb5d87e03bd63c968",
+  "hi": "BSNL जुड़ गया: रिचार्ज और बैलेंस दोनों में।\nबैलेंस डालते ही कमीशन जुड़ता है: 1,000 दो तो 1,030 अपने आप लिखा आता है, और बदल भी सकते हैं।\nस्टाफ को खरीद रेट और मुनाफ़ा नहीं दिखता। वे बिक्री और नया माल (सामान और गिनती) डाल सकते हैं, रेट मालिक बाद में लिखते हैं।\nस्टाफ अपने नाम पर टैप करके अपने कोड से लॉगिन करते हैं, और हर एंट्री पर नाम दिखता है।\nWhatsApp बटन: उधारी याद दिलाने के लिए और फ़ोन तैयार होने पर।\nरिपेयर पर वारंटी की तारीख।\nबिक्री और खरीद के बिल में Edit बटन।\nफ़ॉर्म छोटे हुए: कम काम आने वाली चीज़ें \"और जानकारी\" के अंदर हैं।",
+  "en": "BSNL is added, for recharges and for balance.\nThe margin is added with the balance: pay 1,000 and 1,030 is filled in by itself. You can change it.\nStaff do not see purchase rates or profit. They can enter sales and new stock (item and quantity); the owner writes the rate later.\nStaff tap their name and sign in with their own code, and every entry shows the name.\nWhatsApp buttons: to remind about udhaari and to say the phone is ready.\nA warranty date on repairs.\nAn Edit button on sale and purchase bills.\nShorter forms: fields you rarely need are under \"More details\"."
 }
