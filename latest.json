@@ -1,9 +1,9 @@
 {
-  "code": 16,
-  "name": "2.9",
-  "apk": "AmoreFix-2.9.apk",
-  "size": 713427,
-  "sha256": "3cc59c1efe5f7670a16c3cd09b12eb829539dde910d5df0eb5d87e03bd63c968",
-  "hi": "BSNL जुड़ गया: रिचार्ज और बैलेंस दोनों में।\nबैलेंस डालते ही कमीशन जुड़ता है: 1,000 दो तो 1,030 अपने आप लिखा आता है, और बदल भी सकते हैं।\nस्टाफ को खरीद रेट और मुनाफ़ा नहीं दिखता। वे बिक्री और नया माल (सामान और गिनती) डाल सकते हैं, रेट मालिक बाद में लिखते हैं।\nस्टाफ अपने नाम पर टैप करके अपने कोड से लॉगिन करते हैं, और हर एंट्री पर नाम दिखता है।\nWhatsApp बटन: उधारी याद दिलाने के लिए और फ़ोन तैयार होने पर।\nरिपेयर पर वारंटी की तारीख।\nबिक्री और खरीद के बिल में Edit बटन।\nफ़ॉर्म छोटे हुए: कम काम आने वाली चीज़ें \"और जानकारी\" के अंदर हैं।",
-  "en": "BSNL is added, for recharges and for balance.\nThe margin is added with the balance: pay 1,000 and 1,030 is filled in by itself. You can change it.\nStaff do not see purchase rates or profit. They can enter sales and new stock (item and quantity); the owner writes the rate later.\nStaff tap their name and sign in with their own code, and every entry shows the name.\nWhatsApp buttons: to remind about udhaari and to say the phone is ready.\nA warranty date on repairs.\nAn Edit button on sale and purchase bills.\nShorter forms: fields you rarely need are under \"More details\"."
+  "code": 17,
+  "name": "3.0",
+  "apk": "AmoreFix-3.0.apk",
+  "size": 721619,
+  "sha256": "26cdf56f2a62bb50a105698436ffc89cc7a64042da7ce5c839aecad0e8bc1301",
+  "hi": "नया रिपेयर अब दो तरह का: ग्राहक और रिटेल (दुकानदार)।\nखराबी के साथ फोटो, फ़ोन की हालत (डेड / चालू पर नेटवर्क नहीं / लोगो पर अटका) और \"क्या हुआ, कैसे हुआ\" का नोट।\nरिटेल: एक ही जॉब कार्ड में फ़ोन 2, 3, 4, 5 जोड़ें। हर फ़ोन अलग से तैयार या नहीं बना।\n\"फ़ोन तैयार है\" दबाते ही सीधे पेमेंट: कैश, UPI (ट्रांज़ैक्शन ID के साथ) या उधारी। उधारी अपने आप खाते में जुड़ती है।\n\"नहीं बना\" बटन: फ़ोन वापस और एडवांस वापस।\nदुकानदार के सब फ़ोन एक PDF जॉब कार्ड में।\nदुकान के सब फ़ोन पर यह अपडेट डालें।",
+  "en": "New repair now has two ways: Customer and Retail (shopkeeper).\nA photo with the problem, the phone's condition (dead / on but no network / stuck on logo) and a note of what happened.\nRetail: add phone 2, 3, 4, 5 to the same job card. Each phone is ready or not repaired on its own.\n\"Phone is ready\" goes straight to the payment: cash, UPI (with transaction ID) or udhaari, which is added to the account by itself.\n\"Not repaired\" button: give the phone and the advance back.\nAll phones of a shopkeeper on one PDF job card.\nPut this update on all phones of the shop."
 }
