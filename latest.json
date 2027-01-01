@@ -1,9 +1,9 @@
 {
-  "code": 10,
-  "name": "2.3",
-  "apk": "AmoreFix-2.3.apk",
+  "code": 11,
+  "name": "2.4",
+  "apk": "AmoreFix-2.4.apk",
   "size": 664275,
-  "sha256": "5dc401ccdd1aeb3ceb6c0c2db00cf863adb68d87d276cd328a3f0320450a7720",
-  "hi": "अब एक दुकान कई फ़ोन पर चलेगी। मालिक और स्टाफ अपने-अपने फ़ोन से लॉगिन करेंगे।\nबिना इंटरनेट भी एंट्री होगी और बाद में क्लाउड में चली जाएगी।\nइसे चालू करने के लिए: और > क्लाउड और फ़ोन।",
-  "en": "One shop now works on many phones. The owner and staff sign in on their own phones.\nEntries still work without internet and go to the cloud later.\nTo turn it on: More > Cloud and phones."
+  "sha256": "4a832167fbd1fb43e87d59d627d28879a544d16b3fa0558fd2c0b7faa979320f",
+  "hi": "नया अपडेट आने पर लाल पट्टी सामने दिखेगी। उस पर दबाकर अपडेट करें।\nनया: और > ऐप शेयर करें। ऐप का लिंक सीधे WhatsApp या कहीं और भेजें।",
+  "en": "A red notice shows when a new version is ready. Tap it to update.\nNew: More > Share app. Send the app link straight to WhatsApp and other apps."
 }
