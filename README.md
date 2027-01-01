@@ -1,6 +1,6 @@
 # Amore Fix
 
-मोबाइल रिपेयर और एक्सेसरी की दुकान का हिसाब रखने वाला Android ऐप। यहाँ सिर्फ़ ऐप की फ़ाइल रहती है। दुकान का सारा डेटा आपके फ़ोन में ही रहता है।
+मोबाइल रिपेयर और एक्सेसरी की दुकान का हिसाब रखने वाला Android ऐप। यहाँ सिर्फ़ ऐप की फ़ाइल रहती है। दुकान का डेटा आपके फ़ोन में रहता है। मालिक चाहे तो उसे अपनी दुकान के क्लाउड से जोड़ सकता है।
 
 ## डाउनलोड
 
@@ -14,4 +14,4 @@
 
 ---
 
-Android app for running a mobile repair and accessories shop. This repository holds only the app file and `latest.json`, which the app reads to see if a newer version is ready. Shop data stays on the phone.
+Android app for running a mobile repair and accessories shop. This repository holds only the app file and `latest.json`, which the app reads to see if a newer version is ready. Shop data stays on the phone, and in the shop's own cloud if the owner connects it.
