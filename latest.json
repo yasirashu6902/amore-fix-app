@@ -1,9 +1,9 @@
 {
-  "code": 19,
-  "name": "3.2",
-  "apk": "AmoreFix-3.2.apk",
+  "code": 20,
+  "name": "3.3",
+  "apk": "AmoreFix-3.3.apk",
   "size": 725715,
-  "sha256": "73157d3afa554c3bf843eff45cd090502c3b43ae4e0e2caa2c0d498611d23141",
-  "hi": "होम पर \"आज का गल्ला\": नई बिक्री, रिचार्ज और नया रिपेयर से कितना आया, खर्च में कितना गया। दबाने पर पूरा हिसाब खुलता है।\nउसके बगल में \"आज का मुनाफ़ा\" या \"आज का नुकसान\", जो भी हो।\nदुकान बंद करने और खोलने के लिए बटन को 3 सेकंड दबाकर रखें। अलग से कैश गिनना ज़रूरी नहीं।\nकैश गिनकर बंद करना हो तो: और > मेरी दुकान > कैश गिनकर बंद करें।\nदुकान के सब फ़ोन पर यह अपडेट डालें।",
-  "en": "\"Today's galla\" on Home: what came from new sale, recharge and new repair, and what went in expenses. Tap it for the full account.\nBeside it, \"Today's profit\" or \"Today's loss\", whichever it is.\nHold the button for 3 seconds to close or open the shop. Counting the cash is no longer a must.\nTo count first: More > My Shop > Count cash and close.\nPut this update on all phones of the shop."
+  "sha256": "109b3e5827a4da0a09f28385918e5acbb1b8a6df8f83bc239c1cac1b5eb46433",
+  "hi": "होम पर \"दुकान का स्टॉक\": चार्जर, ईयरफ़ोन, हर चीज़ कितने पीस है और कितने पैसे की है।\nनए माल की एंट्री के नीचे ही \"बदलें\" और \"डिलीट करें\"। 10 की जगह 11 लिख दिया तो तुरंत ठीक करें।\nनया रिपेयर में ग्राहक या दुकानदार का नाम और मोबाइल नंबर सबसे ऊपर।\nनया माल लिखते समय सप्लायर के नाम सामने दिखते हैं, एक बार दबाकर चुनें।\nदुकान के सब फ़ोन पर यह अपडेट डालें।",
+  "en": "\"Shop stock\" on Home: how many pieces of chargers, earphones and everything else, and what they are worth.\n\"Edit\" and \"Delete\" right under each new stock entry. Wrote 11 in place of 10? Put it right at once.\nIn New repair, the customer's or shopkeeper's name and mobile number come first.\nIn New stock, supplier names stand on the screen; one tap chooses.\nPut this update on all phones of the shop."
 }
